@@ -85,6 +85,7 @@
 ^marvelje/dietdatabase$
 ^ManuelRuizAravena/Cohen_database_pathogens$
 ^millerse/Wardeh-et-al.-2015$
+^millerse/Ecological-Database-of-the-World-s-Insect-Pathogens$
 ^seltmann/template-dataset$
 ^seltmann/global-bee-interaction-data$
 ^Seunghun-Jung/pollination_catalogue$
