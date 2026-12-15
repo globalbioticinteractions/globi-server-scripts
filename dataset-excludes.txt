@@ -60,6 +60,7 @@
 ^jhpoelen/EDWIP$
 ^jhpoelen/EuPPollNet$
 ^jhpoelen/gpt_interactions$
+^jhpoelen/greenland_interactions$
 ^jhpoelen/magrach2017$
 ^jhpoelen/OBservData$
 ^jhpoelen/olito2015$
