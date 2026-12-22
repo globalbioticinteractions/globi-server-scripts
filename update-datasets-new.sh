@@ -4,6 +4,8 @@
 #
 set -x
 
+WORK_DIR=$(mktemp -d)
+
 DATASETS_ONLINE=$(elton ls --online --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
 DATASETS_LOCAL=$(elton ls --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
 
@@ -14,7 +16,7 @@ if [ $(echo -en ${DATASETS_NEW} | wc -m) -gt 0 ]
 then
   echo "found new datasets"
   echo "updating..."
-  echo -e "${DATASETS_NEW}" | xargs -L1 elton update --no-progress
+  echo -e "${DATASETS_NEW}" | xargs -L1 elton update --work-dir "${WORK_DIR}" --no-progress
   echo "updating... done."
   
   echo "indexing..."
