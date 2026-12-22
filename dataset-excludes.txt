@@ -15,7 +15,7 @@
 ^cooperrlynn/dietdatabase$
 ^debpaul/DIDB$
 ^Dryu0003/dietdatabase$
-^DukeDeWett/CropPoll$
+^DukeDeWett/CropPol$
 ^ecohealthalliance/bat-co-roosting-database$
 ^ElPea9/EuPPollNet$
 ^elntangle/bee-interaction-database$
