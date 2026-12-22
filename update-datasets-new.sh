@@ -6,8 +6,8 @@ set -x
 
 WORK_DIR=$(mktemp -d)
 
-DATASETS_ONLINE=$(elton ls --online --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
-DATASETS_LOCAL=$(elton ls --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
+DATASETS_ONLINE=$(elton ls --work-dir "${WORK_DIR}" --online --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
+DATASETS_LOCAL=$(elton ls --work-dir "${WORK_DIR}" --no-progress | grep -v --file "${GLOBI_LIB_DIR}/dataset-excludes.txt" | sort | uniq)
 
 # note the "!" operator stops the script when no new datasets are found
 DATASETS_NEW=$(diff --changed-group-format='%>' --unchanged-group-format='' <(echo -e "${DATASETS_LOCAL}") <(echo -e "${DATASETS_ONLINE}"))

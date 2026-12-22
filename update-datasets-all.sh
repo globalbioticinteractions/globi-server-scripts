@@ -6,7 +6,7 @@ set -x
 
 WORK_DIR=$(mktemp -d)
 
-elton ls --online --no-progress\
+elton ls --work-dir "${WORK_DIR}" --online --no-progress\
 | grep -v --file "$GLOBI_LIB_DIR/dataset-excludes.txt"\
 | sort\
 | uniq\
