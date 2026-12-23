@@ -35,6 +35,7 @@
 ^globalbioticinteractions/OBservData$
 ^globalbioticinteractions/phi-base-data$
 ^globalbioticinteractions/ummzi$
+^globalbioticinteractions/zenodo-metadata$
 ^globalbioticinteractions/zover$
 ^pizrr/thebig2$
 ^qgroom/yale-peabody$
